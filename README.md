@@ -242,12 +242,12 @@ Two Power BI dashboards sit on top of the Gold warehouse, built directly against
 ### Developer Analysis
 Lets a user select a single developer and immediately see their average demand score, total previous projects, payment flexibility score, market reputation, and delivery punctuality — a quick health check on any developer in the dataset.
 
-<img src="Power BI Analysis\DeveloperAnalysis.png" alt="Developer Analysis dashboard" width="850">
+<img src="05_PowerBI\DeveloperAnalysis.png" alt="Developer Analysis dashboard" width="850">
 
 ### Geographic ROI
 A city-level map of average price per square meter, paired with a curve showing how price per square meter falls off with distance from the city center, a listings-count breakdown by city, and a ranked table of "cities in demand" scored by demand and installment flexibility, with a star rating for quick comparison.
 
-<img src="Power BI Analysis\Geographic Analysis .png" alt="Geographic ROI dashboard" width="850">
+<img src="05_PowerBI\Geographic Analysis .png" alt="Geographic ROI dashboard" width="850">
 
 *(Full interactive report file: `project2.pbix`)*
 
