@@ -256,20 +256,19 @@ A city-level map of average price per square meter, paired with a curve showing 
 ## Repository Structure
 
 ```text
-├── bronze/
+├── 01_bronze/
 │   └── 01_Bronze_Ingestion.py       # Layer 1: Load raw parquet into a Delta table
-├── silver/
+├── 02_silver/
 │   └── 02_Silver_Cleansing.py       # Layer 2: Standardize, clean, and impute
-├── gold/
+├── 03_gold/
 │   ├── 03_Gold_DWH.py               # Layer 3: Build dimensions and fact table
-│   └── 04_Gold_Constraints.py       # Layer 3: Apply PK/FK constraints in Unity Catalog
-├── assistant/
-│   ├── app.py                       # Streamlit + Gemini natural-language SQL assistant
-│   └── run.bat                      # Windows launcher for the assistant
-├── assets/
+│   └── 04_Gold_Constraints.py 
+├── 04_rag/
+│   ├── app.py                       # Streamlit + Gemini natural-language SQL 
+│   └── run.bat 
+├── 05_PowerBI/
 │   ├── developer_analysis.png       # Dashboard screenshot
-│   └── geographic_roi.png           # Dashboard screenshot
-├── project2.pbix                    # Power BI report
+│   └── geographic_roi.png        # Layer 3: Apply PK/FK constraints in Unity           
 ├── LICENSE
 └── README.md
 ```
