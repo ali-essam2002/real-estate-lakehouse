@@ -268,7 +268,7 @@ A city-level map of average price per square meter, paired with a curve showing 
 │   └── run.bat 
 ├── 05_PowerBI/
 │   ├── developer_analysis.png       # Dashboard screenshot
-│   └── geographic_roi.png        # Layer 3: Apply PK/FK constraints in Unity           
+│   └── geographic_roi.png           # Layer 3: Apply PK/FK constraints in Unity           
 ├── LICENSE
 └── README.md
 ```
